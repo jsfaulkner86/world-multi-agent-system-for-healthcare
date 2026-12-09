@@ -4,7 +4,7 @@ openai>=3.65.0
 
 # FHIR & Healthcare
 fhirclient>=4.4.0
-requests>=2.31.0
+requests>=2.34.2
 httpx>=0.29.0
 
 # Auth / JWT (Epic SMART on FHIR Backend Services)
@@ -13,7 +13,7 @@ cryptography>=51.0.1
 
 # Configuration & Environment
 pydantic>=2.5.0
-pydantic-settings>=2.1.0
+pydantic-settings>=2.16.4
 python-dotenv>=1.0.0
 
 # Memory & Caching
