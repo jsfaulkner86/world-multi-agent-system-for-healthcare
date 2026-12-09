@@ -8,7 +8,7 @@ requests>=2.34.2
 httpx>=0.29.0
 
 # Auth / JWT (Epic SMART on FHIR Backend Services)
-PyJWT>=2.8.0
+PyJWT>=2.15.1
 cryptography>=51.0.1
 
 # Configuration & Environment
