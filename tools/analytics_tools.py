@@ -1,6 +1,6 @@
 """analytics_tools.py — Risk stratification and analytics tools."""
 
-from langchain.tools import tool
+from crewai.tools import tool
 from loguru import logger
 
 
