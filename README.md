@@ -21,7 +21,6 @@ W.O.R.L.D. collapses that into a single orchestrated agent pipeline. One patient
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![CrewAI](https://img.shields.io/badge/CrewAI-Orchestration-FF4B4B?style=flat-square)](https://crewai.com)
-[![LangChain](https://img.shields.io/badge/LangChain-Tools-1C3C3C?style=flat-square)](https://langchain.com)
 [![FHIR R4](https://img.shields.io/badge/FHIR-R4-FF6B35?style=flat-square)](https://hl7.org/fhir/R4/)
 [![Epic](https://img.shields.io/badge/Epic-SMART%20on%20FHIR-C8102E?style=flat-square)](https://fhir.epic.com)
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com)
@@ -114,7 +113,7 @@ All FHIR tools authenticate via **SMART on FHIR Backend Services** (RS384 JWT �
 | `create_note` | `DocumentReference` | Base64-encoded clinical note creation in Epic |
 | `get_analytics` | Internal | Population-level analytics and risk signal aggregation |
 
-> All tools use `@tool` (LangChain decorator) — compatible with CrewAI, LangGraph, LangChain, and AutoGen without modification.
+> All tools use CrewAI's `@tool` decorator. Call one directly with `.run(...)`, for example `get_patient.run(patient_id="...")`.
 
 ---
 
@@ -206,7 +205,7 @@ world-multi-agent-system-for-healthcare/
 │   ├── compliance_agent.py        # HIPAA + CMS + regulatory
 │   └── ehr_agent.py               # Epic FHIR R4 read/write
 ├── tools/
-│   ├── fhir_tools.py              # SMART-on-FHIR FHIR R4 LangChain tools
+│   ├── fhir_tools.py              # SMART-on-FHIR FHIR R4 CrewAI tools
 │   ├── ehr_tools.py               # EHR utility tools
 │   └── analytics_tools.py         # Population analytics + risk signals
 ├── memory/

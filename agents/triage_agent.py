@@ -27,4 +27,4 @@ class TriageAgent:
             f"Patient: {age}y/o {gender}. Chief complaint: {complaint}. "
             "Assign ESI score, identify red flags, and recommend care pathway."
         )
-        return self.agent.llm.predict(prompt)
+        return self.agent.llm.call(prompt)
