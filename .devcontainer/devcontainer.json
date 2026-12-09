@@ -1,0 +1,14 @@
+{
+  "name": "world-multi-agent-system-for-healthcare",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "postAttachCommand": "echo 'Try: OPENAI_API_KEY=placeholder python -m pytest -q   (no API key needed for the tests)'",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "README.md",
+        "agents/coordinator_agent.py"
+      ]
+    }
+  }
+}

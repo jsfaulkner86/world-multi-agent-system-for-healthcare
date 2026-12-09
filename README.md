@@ -30,7 +30,7 @@ W.O.R.L.D. collapses that into a single orchestrated agent pipeline. One patient
 
 <br />
 
-[Agent Reference](#agent-reference) · [Tool Reference](#fhir-tool-reference) · [Architecture](#architecture) · [Quick Start](#quick-start) · [Failure Modes](#known-failure-modes) · [Portfolio](#use-it-with-this-portfolio)
+[Agent Reference](#agent-reference) · [Tool Reference](#fhir-tool-reference) · [Architecture](#architecture) · [Quick Start](#quick-start) · [Failure Modes](#known-failure-modes) · [Roadmap](#roadmap) · [Portfolio](#use-it-with-this-portfolio)
 
 <br />
 
@@ -133,6 +133,18 @@ context = self.memory.retrieve(patient_id)
 
 ---
 
+## Try it in your browser
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/jsfaulkner86/world-multi-agent-system-for-healthcare?quickstart=1)
+
+Click **Open in GitHub Codespaces** (a free GitHub account is needed; it runs on your own account's free monthly hours). Everything installs automatically. When the terminal appears, run the test suite, which needs no API key or EHR access:
+
+```bash
+OPENAI_API_KEY=placeholder python -m pytest -q
+```
+
+To run the agents themselves (`python main.py`), add your own OpenAI key as a [Codespaces secret](https://docs.github.com/en/codespaces/managing-your-codespaces/managing-your-account-specific-secrets-for-github-codespaces) named `OPENAI_API_KEY`. Use synthetic data only.
+
 ## Quick Start
 
 ```bash
@@ -228,6 +240,17 @@ world-multi-agent-system-for-healthcare/
 | PHI in agent verbose logs | Unmasked PHI in stdout/loguru output | Disable `verbose=True` in production; route through [`healthcare-compliance-guardrail`](https://github.com/jsfaulkner86/healthcare-compliance-guardrail) |
 | RS384 token expiry during long crew execution | Silent FHIR auth failure mid-task | Pre-expiry token refresh with 5-min rotation buffer in `oauth.py` |
 | Compliance agent hallucinated regulatory reference | False compliance clearance | Add citation grounding + [`verity`](https://github.com/jsfaulkner86/verity) confidence scoring on compliance output |
+
+---
+
+## Roadmap
+
+- [x] CrewAI 1.x: native `crewai.LLM` and `@tool` throughout, with regression tests
+- [ ] Namespace shared-memory keys by `patient_id` + run ID, backed by Redis with a TTL
+- [ ] Per-task timeouts, and `Process.hierarchical` for tasks that can run in parallel
+- [ ] Citation grounding on compliance-agent output
+- [ ] Live EHR context via [`ehr-mcp`](https://github.com/jsfaulkner86/ehr-mcp) instead of direct FHIR calls
+- [ ] Route agent logs through [`healthcare-compliance-guardrail`](https://github.com/jsfaulkner86/healthcare-compliance-guardrail) before anything is written
 
 ---
 
