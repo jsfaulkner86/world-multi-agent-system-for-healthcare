@@ -28,4 +28,4 @@ class ClinicalAgent:
             f"Clinical context: {patient_context}. "
             "Provide differential diagnosis, recommended workup, and treatment plan with guideline citations."
         )
-        return self.agent.llm.predict(prompt)
+        return self.agent.llm.call(prompt)
