@@ -1,7 +1,6 @@
 """coordinator_agent.py — Master orchestrator agent using CrewAI."""
 
-from crewai import Agent, Crew, Task, Process
-from langchain_openai import ChatOpenAI
+from crewai import LLM, Agent, Crew, Task, Process
 from loguru import logger
 from config.settings import settings
 from agents.triage_agent import TriageAgent
@@ -15,7 +14,7 @@ class CoordinatorAgent:
     """Orchestrates all sub-agents and manages the end-to-end healthcare workflow."""
 
     def __init__(self):
-        self.llm = ChatOpenAI(
+        self.llm = LLM(
             model=settings.openai_model,
             api_key=settings.openai_api_key,
         )

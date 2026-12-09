@@ -28,4 +28,4 @@ class ComplianceAgent:
             f"Workflow context: {workflow_context}. "
             "Identify any HIPAA, CMS, or Joint Commission compliance risks and recommend mitigations."
         )
-        return self.agent.llm.predict(prompt)
+        return self.agent.llm.call(prompt)
