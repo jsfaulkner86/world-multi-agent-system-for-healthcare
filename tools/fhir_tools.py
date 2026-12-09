@@ -1,11 +1,11 @@
-"""fhir_tools.py — FHIR R4 tools for agent use via LangChain @tool decorator.
+"""fhir_tools.py — FHIR R4 tools for agent use via CrewAI's @tool decorator.
 
 All requests are authenticated via Epic OAuth2 SMART on FHIR (Backend Services flow).
 """
 
 import base64
 import httpx
-from langchain.tools import tool
+from crewai.tools import tool
 from loguru import logger
 from config.settings import settings
 from config.oauth import get_backend_access_token
