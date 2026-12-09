@@ -27,6 +27,7 @@ W.O.R.L.D. collapses that into a single orchestrated agent pipeline. One patient
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com)
 [![Redis Ready](https://img.shields.io/badge/Redis-Memory%20Ready-DC382D?style=flat-square&logo=redis&logoColor=white)](#memory-layer)
 [![License](https://img.shields.io/badge/License-MIT-gray?style=flat-square)](LICENSE)
+[![CI](https://github.com/jsfaulkner86/world-multi-agent-system-for-healthcare/actions/workflows/ci.yml/badge.svg)](https://github.com/jsfaulkner86/world-multi-agent-system-for-healthcare/actions/workflows/ci.yml)
 
 <br />
 
@@ -253,6 +254,10 @@ If this system is useful to you, a ⭐ helps others find it.
 If you're a health system or women's health tech company building multi-agent clinical AI and need the orchestration architecture designed properly — this is the kind of infrastructure I architect at [The Faulkner Group](https://thefaulknergroupadvisors.com).
 
 ---
+
+## Contributing and security
+
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Use synthetic data only. Report security problems privately as described in [SECURITY.md](SECURITY.md). Changes are recorded in the [CHANGELOG](CHANGELOG.md).
 
 ## Security
 
