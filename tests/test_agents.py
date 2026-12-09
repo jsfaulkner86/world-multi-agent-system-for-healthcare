@@ -2,7 +2,7 @@
 
 import pytest
 from unittest.mock import MagicMock, patch
-from crewai import LLM
+from crewai import LLM, BaseLLM
 from crewai.tools import BaseTool
 from agents.triage_agent import TriageAgent
 from agents.clinical_agent import ClinicalAgent
@@ -67,7 +67,7 @@ def test_coordinator_builds_all_agents():
     from agents.coordinator_agent import CoordinatorAgent
 
     coordinator = CoordinatorAgent()
-    assert isinstance(coordinator.llm, LLM)
+    assert isinstance(coordinator.llm, BaseLLM)  # LLM(...) returns a provider-specific BaseLLM
     assert coordinator.ehr.agent.role
 
 
