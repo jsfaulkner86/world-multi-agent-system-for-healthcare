@@ -3,7 +3,7 @@ crewai>=1.0.0,<2.0.0
 openai>=3.65.0
 
 # FHIR & Healthcare
-fhirclient>=4.1.0
+fhirclient>=4.4.0
 requests>=2.31.0
 httpx>=0.29.0
 
