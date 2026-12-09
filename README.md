@@ -281,6 +281,6 @@ MIT — See [LICENSE](./LICENSE).
 *The orchestration spine for multi-agent clinical AI.*
 
 *Part of The Faulkner Group's healthcare agentic AI portfolio → [github.com/jsfaulkner86](https://github.com/jsfaulkner86)*  
-*Built from 15 years and 12 Epic enterprise health system deployments.*
+*Built from 15 years of Epic enterprise health system work.*
 
 </div>
